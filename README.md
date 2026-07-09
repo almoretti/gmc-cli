@@ -1,7 +1,7 @@
 # gmc-cli — Google Merchant Center CLI
 
 [![CI](https://github.com/almoretti/gmc-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/almoretti/gmc-cli/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/gmc-cli.svg)](https://pypi.org/project/gmc-cli/)
+[![PyPI](https://img.shields.io/pypi/v/gmc-cli)](https://pypi.org/project/gmc-cli/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 A standalone command-line client for the **Google Merchant API v1**
